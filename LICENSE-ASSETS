@@ -1,0 +1,19 @@
+Copyright (c) 2026 Hyperspawn (https://hyperspawn.co)
+
+Everything in this repository that is not software source code (CAD files, STEP / STL / 3MF / f3z / USD models,
+drawings, bills of materials, documentation, images, renders, videos, 3D scenes, datasets, recorded motions and
+trained model weights) is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+License (CC BY-NC-SA 4.0).
+
+You may share and adapt this material for noncommercial purposes, as long as you give appropriate credit to
+Hyperspawn, link to the license, indicate if changes were made, and distribute your contributions under the same
+license. Commercial use of any kind (selling, manufacturing for sale, paid services, use in a commercial product) is
+not permitted without a separate commercial license from Hyperspawn.
+
+Full license text: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+Summary: https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Software source code in this repository is licensed separately, under the PolyForm Noncommercial License 1.0.0 (see
+LICENSE). Third-party components keep their own licenses (see THIRD_PARTY_NOTICES.md where present).
+
+Commercial licensing: https://hyperspawn.co, priyanshu@hyperspawn.co

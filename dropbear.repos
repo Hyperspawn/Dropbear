@@ -1,0 +1,137 @@
+# Every Dropbear repository at matching versions (vcstool: https://github.com/dirk-thomas/vcstool).
+#   pip install vcstool && vcs import < dropbear.repos        # clones into ./<domain>/<repo>
+#   vcs pull                                                   # update them all
+# 'version' is a branch today; hardware releases pin tags (v2 = the final actuators).
+repositories:
+  front/dropbear_docs:
+    type: git
+    url: https://github.com/Hyperspawn/dropbear_docs.git
+    version: main
+  hardware/dropbear_hardware:
+    type: git
+    url: https://github.com/Hyperspawn/dropbear_hardware.git
+    version: main
+  hardware/dropbear_cad:
+    type: git
+    url: https://github.com/Hyperspawn/dropbear_cad.git
+    version: main
+  hardware/dropbear_carapace:
+    type: git
+    url: https://github.com/Hyperspawn/dropbear_carapace.git
+    version: main
+  hardware/dropbear_printables:
+    type: git
+    url: https://github.com/Hyperspawn/dropbear_printables.git
+    version: main
+  hardware/dropbear_bom:
+    type: git
+    url: https://github.com/Hyperspawn/dropbear_bom.git
+    version: main
+  hardware/dropbear_electronics:
+    type: git
+    url: https://github.com/Hyperspawn/dropbear_electronics.git
+    version: main
+  hardware/dropbear_firmware:
+    type: git
+    url: https://github.com/Hyperspawn/dropbear_firmware.git
+    version: main
+  hardware/Dropbear-Neck-Assembly:
+    type: git
+    url: https://github.com/Hyperspawn/Dropbear-Neck-Assembly.git
+    version: main
+  hardware/dropbear-feet:
+    type: git
+    url: https://github.com/Hyperspawn/dropbear-feet.git
+    version: main
+  media/dropbear_crane:
+    type: git
+    url: https://github.com/Hyperspawn/dropbear_crane.git
+    version: main
+  actuators/myactuator-can:
+    type: git
+    url: https://github.com/Hyperspawn/myactuator-can.git
+    version: main
+  actuators/dropbear_actuators:
+    type: git
+    url: https://github.com/Hyperspawn/dropbear_actuators.git
+    version: main
+  actuators/actuator-testbench:
+    type: git
+    url: https://github.com/Hyperspawn/actuator-testbench.git
+    version: main
+  sim/dropbear_sim:
+    type: git
+    url: https://github.com/Hyperspawn/dropbear_sim.git
+    version: main
+  sim/dropbear_urdf:
+    type: git
+    url: https://github.com/Hyperspawn/dropbear_urdf.git
+    version: main
+  sim/dropbear_mjcf:
+    type: git
+    url: https://github.com/Hyperspawn/dropbear_mjcf.git
+    version: main
+  sim/dropbear_rviz:
+    type: git
+    url: https://github.com/Hyperspawn/dropbear_rviz.git
+    version: main
+  sim/dropbear_gazebo:
+    type: git
+    url: https://github.com/Hyperspawn/dropbear_gazebo.git
+    version: main
+  sim/dropbear_ros:
+    type: git
+    url: https://github.com/Hyperspawn/dropbear_ros.git
+    version: main
+  sim/hyperspawn_isaacstack:
+    type: git
+    url: https://github.com/Hyperspawn/hyperspawn_isaacstack.git
+    version: main
+  sim/dropbear_isaac:
+    type: git
+    url: https://github.com/Hyperspawn/dropbear_isaac.git
+    version: master
+  sim/dropbear_rl:
+    type: git
+    url: https://github.com/Hyperspawn/dropbear_rl.git
+    version: master
+  learning/dropbear-wbc:
+    type: git
+    url: https://github.com/Hyperspawn/dropbear-wbc.git
+    version: main
+  learning/dropbear_motions:
+    type: git
+    url: https://github.com/Hyperspawn/dropbear_motions.git
+    version: main
+  learning/dropbear-locomotion:
+    type: git
+    url: https://github.com/Hyperspawn/dropbear-locomotion.git
+    version: main
+  learning/dropbear-research:
+    type: git
+    url: https://github.com/robit-man/dropbear-research.git
+    version: main
+  learning/dropbear_control:
+    type: git
+    url: https://github.com/robit-man/dropbear_control.git
+    version: main
+  learning/dropbear_teleop:
+    type: git
+    url: https://github.com/Hyperspawn/dropbear_teleop.git
+    version: main
+  learning/dropbear_sim2real:
+    type: git
+    url: https://github.com/Hyperspawn/dropbear_sim2real.git
+    version: main
+  learning/dropbear_testing:
+    type: git
+    url: https://github.com/Hyperspawn/dropbear_testing.git
+    version: main
+  learning/llm-control:
+    type: git
+    url: https://github.com/Hyperspawn/llm-control.git
+    version: main
+  media/dropbear_media:
+    type: git
+    url: https://github.com/Hyperspawn/dropbear_media.git
+    version: main

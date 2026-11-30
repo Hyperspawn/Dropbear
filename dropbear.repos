@@ -135,3 +135,7 @@ repositories:
     type: git
     url: https://github.com/Hyperspawn/dropbear_media.git
     version: main
+  media/dropbear_blender:
+    type: git
+    url: https://github.com/Hyperspawn/dropbear_blender.git
+    version: main

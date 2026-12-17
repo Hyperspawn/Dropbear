@@ -45,7 +45,7 @@ Replay any motor in any joint against the recorded demand:
 - **To machine:** the four ankle cranks and the four hip hubs (hip roll and hip pitch), in 7075 aluminium. The printed
   shape stays the same.
 - **Freed:** 4 CEM-60, 4 X10 1:7 and 8 of the 12 X8 Pros, as spares or for the hands.
-- **Mass:** 59.6 kg in simulation (CAD masses plus the motor swaps), against 54.9 kg for Build B and 56.2 kg for the v1
+- **Mass:** 59.5 kg in simulation (CAD masses plus the motor swaps), against 54.9 kg for Build B and 56.2 kg for the v1
   CAD. The real robot will be heavier.
 - **Bearings:** three leg pivots go past one 608's static rating in a lunge. Use two 608s per pivot, or a 6001 / 6201,
   with metal-sleeved seats.

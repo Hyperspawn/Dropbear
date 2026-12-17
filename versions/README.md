@@ -14,7 +14,7 @@ built from them. Every hardware and simulation repository tags the same versions
 | Shoulder pitch · roll | X10 1:7 · X8 Pro | X10 1:7 · X8 Pro | **X10-200 · X8-120** |
 | Upper-arm twist · elbow · wrist | X8 Pro | X8 Pro | X8 Pro · **X8-120** · X8 Pro |
 | Actuated joints | 22 + 6 neck steppers | 20 powered + 6 neck | 22 + 6 neck steppers |
-| Mass | 56.2 kg (CAD) | not weighed (estimated 60-65 kg) | 59.6 kg (sim, CAD + motor swaps) |
+| Mass | 56.2 kg (CAD) | not weighed (estimated 60-65 kg) | 59.5 kg (sim, CAD + motor swaps) |
 | Height | 1.86 m | 1.86 m | 1.86 m |
 | Motors to buy | | | 10 X8-120, 4 X10-200, 4 X6-60 (~$12,000) |
 | Status | design | on the bench | CAD and simulation done; parts to order |

@@ -32,7 +32,7 @@ Nothing in v2 has run on the robot yet: the results are CAD and simulation.
 | Hip roll · hip pitch · knee | X10-S2 1:35 | not installed · CEM-60 · CEM-60 | **X8-120 · X8-120 · X10-200** |
 | Hip yaw · ankles | X10 1:7 · X8 Pro | X10 1:7 · X8 Pro | **X8-120 · X6-60** |
 | Shoulder pitch · roll · elbow | X10 1:7 · X8 Pro · X8 Pro | same | **X10-200 · X8-120 · X8-120** |
-| Mass | 56.2 kg (CAD) | not weighed | 59.6 kg ([sim](https://github.com/Hyperspawn/dropbear_mjcf)) |
+| Mass | 56.2 kg (CAD) | not weighed | 59.5 kg ([sim](https://github.com/Hyperspawn/dropbear_mjcf)) |
 
 Every joint, old motor to new, with the reason, the numbers, the cost and the known issues:
 **[versions/v2](versions/v2/README.md)** · [all versions](versions/README.md) · [roadmap](ROADMAP.md).
@@ -120,7 +120,7 @@ how they fit together. Click the map for the interactive version, or a card to o
 <a href="https://github.com/Hyperspawn/dropbear_crane"><img src="https://raw.githubusercontent.com/Hyperspawn/hyperspawn.github.io/main/readme/cards/dropbear_crane.png" width="32%" alt="dropbear_crane: A 200 kg gantry that holds the robot while it learns."></a>
 </p>
 
-**Heavy files on Hugging Face** (16.2 GB): [dropbear-3d](https://huggingface.co/datasets/Hyperspawn/dropbear-3d) 10.8 GB · [dropbear-carapace-data](https://huggingface.co/datasets/Hyperspawn/dropbear-carapace-data) 2.7 GB · [dropbear-wbc](https://huggingface.co/Hyperspawn/dropbear-wbc) 890 MB · [dropbear-cad-data](https://huggingface.co/datasets/Hyperspawn/dropbear-cad-data) 797 MB · [dropbear-cad](https://huggingface.co/datasets/Hyperspawn/dropbear-cad) 736 MB · [dropbear-motions](https://huggingface.co/datasets/Hyperspawn/dropbear-motions) 234 MB. Each repository fetches its own with `python tools/fetch_data.py`, which checks every file against its SHA-256.
+**Heavy files on Hugging Face** (16.2 GB): [dropbear-3d](https://huggingface.co/datasets/Hyperspawn/dropbear-3d) 10.8 GB · [dropbear-carapace-data](https://huggingface.co/datasets/Hyperspawn/dropbear-carapace-data) 2.7 GB · [dropbear-wbc](https://huggingface.co/Hyperspawn/dropbear-wbc) 890 MB · [dropbear-cad-data](https://huggingface.co/datasets/Hyperspawn/dropbear-cad-data) 797 MB · [dropbear-cad](https://huggingface.co/datasets/Hyperspawn/dropbear-cad) 736 MB · [dropbear-motions](https://huggingface.co/datasets/Hyperspawn/dropbear-motions) 234 MB. Each repository fetches its own with `python tools/fetch_data.py` (`tools/fetch_assets.py` in dropbear-wbc), which checks every file against its SHA-256.
 <!-- org-map:end -->
 
 Clone everything at matching versions: `pip install vcstool && vcs import < dropbear.repos`.

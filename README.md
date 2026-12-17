@@ -134,11 +134,11 @@ the build guide), so one tag checks out one consistent robot.
 | Explore Dropbear | [Browser simulator](https://hyperspawn.org/sim) | Open the scene and explore the robot before setting up a development environment. |
 | Run it on my computer | [MuJoCo models](https://github.com/Hyperspawn/dropbear_mjcf) | `pip install mujoco`, then `python -m mujoco.viewer --mjcf serial/scene_v2.xml` to look at v2. |
 | Watch it move | [Motion library](https://github.com/Hyperspawn/dropbear_motions) | `python tools/fetch_data.py` fetches all 138 clips; `python tools/preview.py <clip>` turns one into a GIF. |
-| Try a trained policy | [Whole-body control](https://github.com/Hyperspawn/dropbear-wbc) | `python tools/fetch_assets.py` fetches the robot and the trained policies; with Isaac Lab 2.2, watch one walk on the motor twin. |
+| Try a trained policy | [Whole-body control](https://github.com/Hyperspawn/dropbear-wbc) | `python tools/fetch_assets.py --groups usd,policies,motions` fetches the robot, the trained policies and the clips; with Isaac Lab 2.2, watch one walk on the motor twin. |
 | Build my own | [Build platform](https://hyperspawn.org/platform) | Open the Workshop, choose an assembly, and review its parts and prints. |
 | Print a part or assemble a limb | [Printable parts](https://github.com/Hyperspawn/dropbear_printables) | Choose a subassembly and open its prepared `.3mf` plates or individual STL files. The parts v2 changed are in `v2/`. |
 | Follow the build step by step | [Build guide](https://github.com/Hyperspawn/dropbear_docs) | 90 steps generated from the v2 CAD, each part shown where it goes. |
-| Work on walking | [Locomotion](https://github.com/Hyperspawn/dropbear-locomotion) | Follow the setup guide, load a published checkpoint, and use the interactive viewer. |
+| Work on walking | [Whole-body control](https://github.com/Hyperspawn/dropbear-wbc) | Walking is trained here (`Dropbear-Velocity-Flat-v0` and the rough-terrain walker, `docs/LOCOMOTION.md`). Pick the build with `--actuator_profile`. |
 | Observe connected controllers | [dropbear_control](https://github.com/robit-man/dropbear_control) | Run the local dashboard, open `/?live=1`, and use the Devices view for receive-only leg state and firmware diagnostics. |
 | Change the mechanical design | [Hardware](https://github.com/Hyperspawn/dropbear_hardware) | Open the full assembly or a component in CAD. `python tools/fetch_data.py` fetches the v2 assembly from Hugging Face. |
 
@@ -192,24 +192,26 @@ Build files, documentation, and control software are evolving at different speed
 
 ## Walking you can inspect and reproduce
 
-The [Dropbear locomotion project](https://github.com/Hyperspawn/dropbear-locomotion) publishes an Isaac Lab training environment, robot USD, policy checkpoints, evaluation reports, and an interactive viewer. You can load a policy, steer a simulated Dropbear, inspect its motion, and continue training.
+[dropbear-wbc](https://github.com/Hyperspawn/dropbear-wbc) trains whole-body control on the full closed-loop robot in
+Isaac Lab with datasheet motor models: walking on flat ground and rough terrain, and tracking the
+[motion library](https://github.com/Hyperspawn/dropbear_motions). Each build's motors are a profile there, so the same
+task trains on v1.1 or on v2.
 
-[![Dropbear locomotion training shown in the interactive viewer](https://raw.githubusercontent.com/Hyperspawn/dropbear-locomotion/main/media/dropbear_train_live_domain_randomization.png)](https://github.com/Hyperspawn/dropbear-locomotion)
+[![Dropbear walking on the datasheet motor twin, with the per-motor torque dashboard](https://raw.githubusercontent.com/Hyperspawn/dropbear-wbc/main/docs/media/deployable_walk.jpg)](https://hyperspawn.github.io/dropbear-wbc/)
 
-*Isaac Lab simulation, with a training environment mirrored into the live viewer.*
+*Deployable walk on the motor twin: no-state policy, datasheet motors, 20 ms target ramp. Hardware gate: PASS.*
 
-The published **v0.1.0 flat-ground policy completed 128 simulation trials with zero falls**: 32 each for forward, backward, left, and right commands. Each trial ran for 20 seconds on a plane, with pushes disabled and a commanded speed of 0.20 m/s. Backward and lateral speed tracking remain areas for improvement. [Read the evaluation results](https://github.com/Hyperspawn/dropbear-locomotion/blob/main/evaluation/cardinal_0.20_strict_128.json).
-
-The **v0.2.0 terrain checkpoint is experimental**, adding terrain observations and low-obstacle training. These are simulation releases; physical walking and robustness require separate validation.
-
-**[Run the locomotion quick start →](https://github.com/Hyperspawn/dropbear-locomotion#quick-start)**
-
-For v2, [dropbear-wbc](https://github.com/Hyperspawn/dropbear-wbc) trains whole-body control on the full closed-loop
-robot in Isaac Lab with datasheet motor models: walking, and tracking the [motion library](https://github.com/Hyperspawn/dropbear_motions).
 [dropbear_testing](https://github.com/Hyperspawn/dropbear_testing) benchmarks every policy (shoves from 8 directions,
 6 terrains, motor heat and torque limits, and whether the robot really did the motion), and
 [dropbear_sim2real](https://github.com/Hyperspawn/dropbear_sim2real) lists every known place the twin differs from the
-real robot. These are simulation results too: nothing has run on v2 hardware yet.
+real robot. These are simulation results: nothing has run on v2 hardware yet.
+
+**[Run the dropbear-wbc quick start →](https://github.com/Hyperspawn/dropbear-wbc#quick-start)**
+
+The first walker, [dropbear-locomotion](https://github.com/Hyperspawn/dropbear-locomotion) (v0.1/v0.2), is kept as it
+was released and not trained further. Its v0.1.0 flat-ground policy completed 128 simulation trials with zero falls
+([evaluation](https://github.com/Hyperspawn/dropbear-locomotion/blob/main/evaluation/cardinal_0.20_strict_128.json)),
+on a plant with a locked left knee and H1-style motor limits that dropbear-wbc fixes.
 
 ## What we are working toward
 
